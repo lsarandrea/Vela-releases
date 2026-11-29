@@ -3,6 +3,28 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.21</title>
+            <pubDate>Sun, 29 Nov 2026 04:10:08 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
+<ul>
+<li><b>Link esterni</b>: i link verso altri siti non si aprono più dentro Vela ma nel browser. Un avviso ti dice che stai uscendo e ti fa scegliere il browser (sul Mac tutti quelli installati; su iPhone e iPad il predefinito, Chrome, Firefox, Edge o Brave se ci sono). L&#x27;avviso si può spegnere (sconsigliato) e riaccendere in Impostazioni → Generale → Link esterni. Vale anche per i link che passano da pagine di rimando (per esempio youtube.com/redirect) e per le pagine non protette (http). Nei profili Bambini i link esterni non si aprono.</li>
+<li><b>Info</b> nel menu del profilo: versione, build, data di rilascio, se è una beta, sviluppatore e il pulsante della Guida.</li>
+<li><b>Guida illustrata</b>: ogni voce ha uno schema di Vela con i punti da toccare numerati e la loro spiegazione.</li>
+<li><b>Mac, mini player</b>: barra di avanzamento con tempo trascorso e durata; trascinandola ti sposti nel video.</li>
+</ul>
+<h2>Correzioni</h2>
+<ul>
+<li>Netflix di nuovo utilizzabile: Vela si presentava ai siti come Safari 17.4 e Netflix rispondeva &quot;browser non supportato&quot; (Mac) o chiedeva di aprire l&#x27;app (iPhone e iPad). Ora usa la versione di Safari del sistema.</li>
+<li>YouTube con &quot;Salta pubblicità integrata&quot;: se lo spot si ferma riparte da solo; sul Mac Vela preme davvero &quot;Salta&quot; (YouTube ignorava i clic simulati) e nel mini player il pulsante &quot;Salta&quot; resta visibile.</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.21-beta.25/Vela.dmg" length="7179394" type="application/octet-stream" sparkle:edSignature="blVudtohQhjefK1jiv94JEaiZfdK/w6VERASB9VcuAgHEvuaeDMgy/RT/0j50gdPPlOeqFe4d9uPX2GJZsITBw=="/>
+        </item>
+        <item>
             <title>1.20</title>
             <pubDate>Sat, 28 Nov 2026 14:02:58 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
