@@ -3,6 +3,41 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.23</title>
+            <pubDate>Mon, 30 Nov 2026 02:07:26 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><p>Questa versione raccoglie tutte le novità delle beta dalla 1.19 alla 1.22.</p>
+<h2>Novità</h2>
+<ul>
+<li><b>Ricerca in tutti i servizi</b>: con la lente scrivi un titolo e premi Invio; Vela lo cerca insieme in tutti i servizi del profilo (con i tuoi accessi) e mostra i risultati in un&#x27;unica schermata, divisi per servizio e ordinati per somiglianza a quello che hai scritto (anche con accenti o piccoli errori). Per i siti senza un indirizzo di ricerca Vela usa il loro campo di ricerca. Tocca un titolo per aprirlo nel suo servizio.</li>
+<li><b>Monitor delle risorse</b> (Generale → App): nella barra di Vela (in basso o in alto, a scelta; su iPhone in alto) tre pallini: memoria, internet e servizio aperto (sul Mac con la percentuale di memoria occupata). Toccandolo vedi la memoria usata da Vela e quella del dispositivo, i servizi aperti, il pulsante &quot;Libera memoria&quot; e quanto rispondono internet e il servizio aperto, per capire se un rallentamento viene dalla tua rete o dal servizio. Si nasconde insieme all&#x27;interfaccia di Vela e si può spegnere dal suo menu (Attiva widget).</li>
+<li><b>Risparmio memoria</b> (acceso di serie): quando il sistema segnala poca memoria, Vela chiude le pagine dei servizi in sottofondo (non quello in uso, né i video in corso o nel riquadro); riaprendoli ripartono dall&#x27;ultima pagina.</li>
+<li><b>Novità più visibili</b>: il pallino rosso compare anche sulla voce Novità del menu del profilo.</li>
+<li><b>Pulsante Modalità più compatto</b>: solo l&#x27;icona di Desktop, Tablet o Smartphone.</li>
+<li><b>Tutorial aggiornato</b> con ricerca, monitor delle risorse, link esterni e Info.</li>
+<li><b>Link esterni</b>: i link verso altri siti non si aprono più dentro Vela ma nel browser. Un avviso ti dice che stai uscendo e ti fa scegliere il browser (sul Mac tutti quelli installati; su iPhone e iPad il predefinito, Chrome, Firefox, Edge o Brave se ci sono). L&#x27;avviso si può spegnere (sconsigliato) e riaccendere in Impostazioni → Generale → Link esterni. Vale anche per i link che passano da pagine di rimando (per esempio youtube.com/redirect) e per le pagine non protette (http). Nei profili Bambini i link esterni non si aprono.</li>
+<li><b>Info</b> nel menu del profilo: versione, build, data di rilascio, se è una beta, sviluppatore e il pulsante della Guida.</li>
+<li><b>Guida illustrata</b>: ogni voce ha uno schema di Vela con i punti da toccare numerati e la loro spiegazione.</li>
+<li><b>Mac, mini player</b>: barra di avanzamento con tempo trascorso e durata; trascinandola ti sposti nel video.</li>
+</ul>
+<h2>Correzioni</h2>
+<ul>
+<li>Nel menu del monitor delle risorse l&#x27;interruttore si chiama &quot;Attiva widget&quot;.</li>
+<li>Netflix di nuovo utilizzabile: Vela si presentava ai siti come Safari 17.4 e Netflix rispondeva &quot;browser non supportato&quot; (Mac) o chiedeva di aprire l&#x27;app (iPhone e iPad). Ora usa la versione di Safari del sistema.</li>
+<li>YouTube con &quot;Salta pubblicità integrata&quot;: se lo spot si ferma riparte da solo; sul Mac Vela preme davvero &quot;Salta&quot; (YouTube ignorava i clic simulati) e nel mini player il pulsante &quot;Salta&quot; resta visibile.</li>
+<li>I servizi che lasci restano davvero fermi: un video o uno spot (per esempio la pubblicità di YouTube) non parte più da solo in sottofondo mentre guardi un altro servizio. Fa eccezione il video che hai mandato nel riquadro del Picture in Picture.</li>
+<li>iPad: &quot;PiP al cambio&quot; non c&#x27;è più. Con Vela aperta il riquadro di sistema fermava l&#x27;immagine del video e a volte bloccava i tocchi; sull&#x27;iPad, come su iPhone, il riquadro parte con il pulsante PiP o uscendo da Vela. Sul Mac resta, con il mini player.</li>
+<li>iPad: dopo aver usato il Picture in Picture l&#x27;interfaccia di Vela non resta più bloccata ai tocchi; premere più volte di fila il pulsante PiP non la blocca più.</li>
+<li>iPhone e iPad: uscendo da Vela con un video in riproduzione il riquadro parte anche quando iOS aveva appena messo in pausa il video; se il riquadro non si apre, il video si ferma (non resta solo l&#x27;audio) e riparte tornando in Vela.</li>
+<li>Il pulsante &quot;Schermo&quot; della barra in basso ha lo stesso aspetto degli altri.</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.23-beta.27/Vela.dmg" length="7396199" type="application/octet-stream" sparkle:edSignature="C8hCaybidbtItCYMf2dmRMrbMw+7C66K40bfSYEtXUSnxpRWqQVsG6rB06sLemKCQKIS4tvsgBUjfDXKeqzaCQ=="/>
+        </item>
+        <item>
             <title>1.22</title>
             <pubDate>Mon, 30 Nov 2026 01:27:39 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
