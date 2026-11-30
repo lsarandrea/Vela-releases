@@ -3,6 +3,20 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.25</title>
+            <pubDate>Mon, 30 Nov 2026 03:53:02 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>1.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
+<ul>
+<li><b>Immagini da file, trascinate o incollate</b>: per l&#x27;avatar del profilo e per l&#x27;icona personalizzata di un servizio, oltre alla libreria Foto puoi scegliere un file dalle cartelle (pannello di apertura sul Mac, app File su iPhone e iPad), trascinare un&#x27;immagine nel riquadro (dal Finder, da un browser o da un&#x27;altra app) o incollarla dagli appunti con il pulsante Incolla (sul Mac anche ⌘V con il riquadro selezionato).</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.25-beta.29/Vela.dmg" length="7475980" type="application/octet-stream" sparkle:edSignature="q09E9A83u9GQ8fTFN3q1oqV9fJzNxmK7ptH+ljpA5cnIIiFhJNd8S0JsTcM1rMuzGD5yx3wf4Zs2TSse/s7ACg=="/>
+        </item>
+        <item>
             <title>1.24</title>
             <pubDate>Mon, 30 Nov 2026 03:27:06 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
