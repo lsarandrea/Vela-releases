@@ -3,6 +3,28 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.24</title>
+            <pubDate>Mon, 30 Nov 2026 03:27:06 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>1.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
+<ul>
+<li><b>iPhone, elenco dei servizi</b>: al posto della fila di icone, a sinistra c&#x27;è un pulsante con l&#x27;icona e il nome del servizio aperto; toccandolo si apre l&#x27;elenco di tutti i servizi (icona, nome, spunta su quello aperto e matita per modificarlo).</li>
+</ul>
+<h2>Correzioni</h2>
+<ul>
+<li>iPhone e iPad: aprendo il menu del profilo o quello della Modalità la barra di Vela non sparisce più.</li>
+<li>iPhone: nel menu Altro le modalità Smartphone, Tablet e Desktop si possono di nuovo scegliere (prima erano grigie).</li>
+<li>iPhone e iPad: il vetro delle barre si ridisegna bene dopo aver ruotato lo schermo.</li>
+<li>L&#x27;interruttore &quot;Attiva widget&quot; nel menu del monitor delle risorse è turchese da acceso come gli altri (nel tema Vetro era tutto bianco); lo stesso per gli interruttori dei filtri del servizio.</li>
+<li>Icone dei servizi personalizzate: dopo &quot;Salva&quot; restano quelle scelte invece di tornare al globo (iPhone, iPad e Mac).</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.24-beta.28/Vela.dmg" length="7435208" type="application/octet-stream" sparkle:edSignature="vajQVUKc/GHeOMHLqYgbRhsyg5qfjATu6BGLMW4oK3qOLwCynwnY5NgEXzFPAxa99c1B/GTS1yghCZLXAnQjDQ=="/>
+        </item>
+        <item>
             <title>1.23</title>
             <pubDate>Mon, 30 Nov 2026 02:07:26 +0100</pubDate>
             <sparkle:version>27</sparkle:version>
