@@ -3,6 +3,25 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.22</title>
+            <pubDate>Mon, 30 Nov 2026 01:27:39 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
+<ul>
+<li><b>Ricerca in tutti i servizi</b>: con la lente scrivi un titolo e premi Invio; Vela lo cerca insieme in tutti i servizi del profilo (con i tuoi accessi) e mostra i risultati in un&#x27;unica schermata, divisi per servizio e ordinati per somiglianza a quello che hai scritto (anche con accenti o piccoli errori). Per i siti senza un indirizzo di ricerca Vela usa il loro campo di ricerca. Tocca un titolo per aprirlo nel suo servizio.</li>
+<li><b>Monitor delle risorse</b> (Generale → App): nella barra di Vela (in basso o in alto, a scelta; su iPhone in alto) tre pallini: memoria, internet e servizio aperto (sul Mac con la percentuale di memoria occupata). Toccandolo vedi la memoria usata da Vela e quella del dispositivo, i servizi aperti, il pulsante &quot;Libera memoria&quot; e quanto rispondono internet e il servizio aperto, per capire se un rallentamento viene dalla tua rete o dal servizio. Si nasconde insieme all&#x27;interfaccia di Vela e si può spegnere dal suo menu.</li>
+<li><b>Risparmio memoria</b> (acceso di serie): quando il sistema segnala poca memoria, Vela chiude le pagine dei servizi in sottofondo (non quello in uso, né i video in corso o nel riquadro); riaprendoli ripartono dall&#x27;ultima pagina.</li>
+<li><b>Novità più visibili</b>: il pallino rosso compare anche sulla voce Novità del menu del profilo.</li>
+<li><b>Pulsante Modalità più compatto</b>: solo l&#x27;icona di Desktop, Tablet o Smartphone.</li>
+<li><b>Tutorial aggiornato</b> con ricerca, monitor delle risorse, link esterni e Info.</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.22-beta.26/Vela.dmg" length="7396039" type="application/octet-stream" sparkle:edSignature="UQwLIlMAThwJ6H0ZCsXghUd/qfwzfGrsyI9hkMKXdEYJkxC7UYN27dEwPHVE3oiZ7TV8IBB0zRaA0rpHR72WDg=="/>
+        </item>
+        <item>
             <title>1.21</title>
             <pubDate>Sun, 29 Nov 2026 04:10:08 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
