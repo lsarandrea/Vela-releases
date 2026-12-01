@@ -3,6 +3,20 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.27</title>
+            <pubDate>Tue, 01 Dec 2026 22:56:03 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
+<ul>
+<li><b>Link esterni, mai un clic a vuoto</b>: quando un link verso un altro sito viene fermato compare un avviso in basso con tre scelte: &quot;Blocca&quot; (per quel sito l&#x27;avviso non compare più), &quot;Apri nel browser esterno&quot; (solo quella volta) e &quot;Consenti&quot; (il sito resta nel servizio, per esempio un altro dominio dello stesso servizio). Le scelte si vedono e si tolgono nei filtri del servizio, in &quot;Link verso altri siti&quot;. I link pubblicitari restano bloccati.</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.27-beta.31/Vela.dmg" length="7516367" type="application/octet-stream" sparkle:edSignature="tkEDxdsq5YgLig8gpLxHVsmjY0ZF1XlLcfStygo8ucIG5ZB9K41pi8yvd43C4me0TdqSZPA+QRuysNXIylsgAQ=="/>
+        </item>
+        <item>
             <title>1.26</title>
             <pubDate>Tue, 01 Dec 2026 22:11:52 +0100</pubDate>
             <sparkle:version>30</sparkle:version>
@@ -553,21 +567,6 @@
 <p>  Face ID o la password del Mac / il codice dell&#x27;iPhone, poi può cambiarla in Impostazioni.</p></body></html>
 ]]></description>
             <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.9/Vela.dmg" length="5583992" type="application/octet-stream" sparkle:edSignature="Q+q2daWHR81S55d2B9qxsu/W7pJHKwhEBzu71hVk4pnNM4b8DKF0gpu4MqctDOpOez003pJFhnJHVUY2SPplBg=="/>
-        </item>
-        <item>
-            <title>1.8</title>
-            <pubDate>Sat, 21 Nov 2026 12:16:19 +0100</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
-<ul>
-<li>Nuova schermata <b>Chi sta guardando?</b>: sfondo animato con i colori dei profili, avatar più</li>
-</ul>
-<p>  grandi e, in basso, un suggerimento sull&#x27;uso di Vela che cambia ogni pochi secondi (tocca per il</p>
-<p>  successivo).</p></body></html>
-]]></description>
-            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.8/Vela.dmg" length="5519244" type="application/octet-stream" sparkle:edSignature="BTOi6V8hL3NNVgyPcSlDsCRMJgPRas3QYvKRrl4MwYIH41MxHQaXPoOj4fiFQWZuvvw6Ma3EtJrYWjQ6UmenCg=="/>
         </item>
     </channel>
 </rss>
