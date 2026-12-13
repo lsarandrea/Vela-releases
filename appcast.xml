@@ -3,6 +3,34 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.29</title>
+            <pubDate>Sun, 13 Dec 2026 03:17:27 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
+<ul>
+<li><b>Home dei servizi</b>: entrando in un profilo scegli cosa guardare tra riquadri, cerchi o una striscia, con la ricerca in tutti i servizi sotto «Cosa guardiamo?». Nessun servizio parte da solo. L&#x27;ultimo servizio usato è in evidenza, un pallino verde segna quelli aperti e sui riquadri compaiono i pulsanti per tornarci, ripartire o terminarli. La legenda si apre dalla linguetta in alto.</li>
+<li><b>Disponi i riquadri</b>: tieni premuto un servizio e trascinalo, o modificalo con la matita; scegli anche quante colonne vedere.</li>
+<li><b>Il sito a tutto schermo</b>: in alto non c&#x27;è più niente, i comandi sono nella pillola in basso, che si sposta dalle maniglie ai lati. Il pulsante Home porta il video nel riquadro.</li>
+<li><b>Impostazioni come su Apple TV</b>, aperte dal riquadro nella home sullo stesso sfondo, con Statistiche e Registro di sistema.</li>
+<li><b>Temi</b>: sette temi a gradiente (Ultravioletto e Platea gratuiti, Barriera, Tramonto, Laguna, Assenzio e Agrumi con Vela Pro). Ogni tema ha il suo sfondo dinamico con un effetto diverso, e una leva regola la velocità del movimento (Aspetto → Sfondo della home).</li>
+<li><b>Sfondi dinamici</b> per la scelta del profilo e la home, e un&#x27;animazione entrando in un profilo.</li>
+<li><b>Musica, radio e podcast</b>: Apple Music, YouTube Music, Amazon Music, Deezer, TIDAL, SoundCloud, TuneIn e le radio di ogni paese, con un mini player nella home che continua in un riquadro uscendo da Vela.</li>
+<li><b>Info e Novità</b>: il + per aggiungere un servizio è nella pillola in alto a destra; le Novità e gli avvisi importanti sono dentro Info.</li>
+<li><b>Ripristina il servizio</b> (menu …) e guida ai filtri quando aggiungi un servizio.</li>
+<li><b>iPhone e iPad</b>: la home e le Impostazioni seguono la dimensione del testo del sistema; su iPhone la pillola è più corta e il widget di stato è una linguetta sotto la pillola.</li>
+</ul>
+<h2>Correzioni</h2>
+<ul>
+<li>Il widget di stato ha sempre la stessa larghezza, qualunque cifra mostri la memoria.</li>
+<li>Il foglio Aggiungi servizio non cambia più altezza scorrendo: su iPad è al centro e mostra tutti i servizi.</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.29-beta.33/Vela.dmg" length="9409874" type="application/octet-stream" sparkle:edSignature="VS4791tV9Ekq3Rtd/PPRxejVP1JbgsBIFzhGTAs6iyFP2AiNsMT1jOkvQBlc+sVaFwzXuKFS97UkVTwiypO3BA=="/>
+        </item>
+        <item>
             <title>1.28</title>
             <pubDate>Wed, 02 Dec 2026 01:48:56 +0100</pubDate>
             <sparkle:version>32</sparkle:version>
@@ -538,24 +566,6 @@
 </ul></body></html>
 ]]></description>
             <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.11-beta.14/Vela.dmg" length="5638025" type="application/octet-stream" sparkle:edSignature="wG/j1I7agzycrxkNBk6VmZPTRFnnympbCoFr6cyHvrno97cX4mqpyY7/ubW7ODsfE+NI7EaG71MGKB+hzTB0BQ=="/>
-        </item>
-        <item>
-            <title>1.10</title>
-            <pubDate>Sat, 21 Nov 2026 13:08:41 +0100</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
-<ul>
-<li>I profili si proteggono con un <b>PIN di 4 cifre</b> al posto della password: quattro caselle, il</li>
-</ul>
-<p>  tastierino numerico su iPhone e iPad, e si entra appena digitata l&#x27;ultima cifra.</p>
-<ul>
-<li>Chi ha ancora una vecchia password la inserisce un&#x27;ultima volta, poi Vela chiede di scegliere il PIN.</li>
-<li>&quot;PIN dimenticato?&quot;: sblocco con Touch ID, Face ID o la password del dispositivo.</li>
-</ul></body></html>
-]]></description>
-            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.10/Vela.dmg" length="5608071" type="application/octet-stream" sparkle:edSignature="EJ1OOzrw82ieOZ6/QwFQUinRExjB+nTm1sH/a3RvsyUA8yQzEspMYpPb1Neb4bJQyyvgvarkGucOOeDME9TbCQ=="/>
         </item>
     </channel>
 </rss>
