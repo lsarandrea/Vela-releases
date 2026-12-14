@@ -3,6 +3,33 @@
     <channel>
         <title>Vela</title>
         <item>
+            <title>1.30</title>
+            <pubDate>Mon, 14 Dec 2026 01:47:43 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style="font-family:-apple-system;font-size:13px"><h2>Novità</h2>
+<ul>
+<li><b>Scorciatoie da tastiera</b> nella home e nei servizi: ⌘1…⌘9 apre i servizi, ⇧⌘H torna alla home, ⌘F cerca, ⌘, apre le Impostazioni, ⌃⌘P cambia profilo; dentro un servizio ⌘R ricarica, ⌘[ e ⌘] vanno indietro e avanti, ⌥⌘← e ⌥⌘→ cambiano servizio, ⌥⌘P avvia il Picture in Picture e ⇧⌘F nasconde l&#x27;interfaccia. Tenendo premuto ⌘ i tasti compaiono sui pulsanti. Si cambiano in <b>Impostazioni → Tastiera</b> (su iPhone e iPad con una tastiera collegata).</li>
+<li><b>Menu dell&#x27;avatar</b> nella home: Cambia profilo, Info (con le Novità), Avvia tutorial, Supporto e Aggiornamenti in un unico menu in alto a destra.</li>
+<li><b>Nome personalizzabile</b> per ogni servizio (Modifica servizio → Nome), utile con due account dello stesso servizio.</li>
+<li>Il pulsante con la <b>matita</b> in basso nella home modifica e sposta i riquadri.</li>
+<li>Versione e build sempre visibili in fondo alla scelta del profilo.</li>
+</ul>
+<h2>Correzioni</h2>
+<ul>
+<li>Il Picture in Picture passa da ⌘P (Stampa, del sistema) a ⌥⌘P.</li>
+<li>Tenendo premuto il mouse su un riquadro si entra in modifica invece di aprire il servizio.</li>
+<li>Scorrendo con le frecce tra i riquadri, la prima riga torna del tutto visibile.</li>
+<li>La leva della velocità degli sfondi dinamici non fa più sfarfallare lo sfondo: il movimento accelera o rallenta in modo fluido.</li>
+<li>Icone dei servizi nitide (YouTube, Paramount+, Pluto TV, Spotify, Prime Video).</li>
+<li>I colori dello sfondo vanno a capo e i profili della scelta iniziale sono allineati in alto.</li>
+</ul></body></html>
+]]></description>
+            <enclosure url="https://github.com/lsarandrea/Vela-releases/releases/download/v1.30-beta.34/Vela.dmg" length="9544930" type="application/octet-stream" sparkle:edSignature="SipJWfQ9lXRtEtuTp6ZT1mXiG3hRwE0dPHTga8S1oe85SFRG68kiBoZWe8OfKt1FcW5F13ANXpVv4r0PEeRJDg=="/>
+        </item>
+        <item>
             <title>1.29</title>
             <pubDate>Sun, 13 Dec 2026 03:17:27 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
